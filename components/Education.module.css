@@ -1,0 +1,5 @@
+.card { display: flex; gap: 20px; align-items: flex-start; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 26px; }
+.icon { font-size: 34px; line-height: 1; }
+.card h3 { margin: 0 0 2px; font-size: 21px; }
+.card p { margin: 0 0 4px; color: var(--muted); }
+.score { display: inline-block; margin-top: 8px; font-weight: 800; color: var(--api); }

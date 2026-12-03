@@ -1,0 +1,8 @@
+.contact { background: var(--ink); color: var(--bg); margin-top: 30px; }
+.inner { padding-top: 72px; padding-bottom: 72px; }
+.title { margin: 0 0 30px; font-size: 30px; letter-spacing: -0.015em; line-height: 1.15; color: var(--bg); }
+.title::after { content: ""; display: block; width: 44px; height: 4px; border-radius: 2px; background: var(--warm); margin-top: 10px; }
+.inner p { max-width: 52ch; margin: 0 0 24px; opacity: 0.85; font-size: 18px; }
+.links { display: flex; gap: 12px; flex-wrap: wrap; }
+.contact :global(.btn) { border-color: var(--bg); color: var(--bg); }
+.contact :global(.btn.primary) { background: var(--bg); color: var(--ink); }

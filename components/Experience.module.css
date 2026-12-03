@@ -1,0 +1,14 @@
+.timeline { border-left: 2px solid var(--line); margin-left: 6px; padding-left: 30px; }
+.job { position: relative; padding-bottom: 34px; }
+.job::before {
+  content: ""; position: absolute; left: -39px; top: 5px; width: 16px; height: 16px;
+  border-radius: 50%; background: var(--c); border: 3px solid var(--bg);
+}
+.date {
+  display: inline-block; font-size: 14px; color: var(--muted); background: var(--surface);
+  border: 1px solid var(--line); border-radius: 99px; padding: 1px 12px; margin-bottom: 6px;
+}
+.title { margin: 0; font-size: 21px; line-height: 1.3; }
+.title span { color: var(--c); font-weight: 600; }
+.job ul { margin: 10px 0 0; padding-left: 18px; color: var(--muted); max-width: 70ch; }
+.job li { margin-bottom: 6px; }

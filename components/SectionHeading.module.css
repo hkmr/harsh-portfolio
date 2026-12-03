@@ -1,0 +1,5 @@
+.heading { margin: 0 0 30px; font-size: 30px; letter-spacing: -0.015em; line-height: 1.15; }
+.heading::after {
+  content: ""; display: block; width: 44px; height: 4px; border-radius: 2px;
+  background: var(--ui); margin-top: 10px;
+}

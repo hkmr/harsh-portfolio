@@ -1,0 +1,12 @@
+.bg { background-image: radial-gradient(var(--line) 1.2px, transparent 1.2px); background-size: 24px 24px; }
+.hero { padding-top: 84px; padding-bottom: 80px; display: grid; grid-template-columns: 1.1fr 1fr; gap: 52px; align-items: center; }
+.avail {
+  display: inline-flex; align-items: center; gap: 8px; background: var(--surface);
+  border: 1px solid var(--line); padding: 5px 14px; border-radius: 99px;
+  font-size: 14px; color: var(--muted); margin-bottom: 22px;
+}
+.avail i { width: 8px; height: 8px; border-radius: 50%; background: var(--api); box-shadow: 0 0 0 4px var(--api-soft); }
+.title { font-size: clamp(38px, 5.6vw, 66px); line-height: 1.02; letter-spacing: -0.025em; font-weight: 800; margin: 0 0 22px; }
+.lead { color: var(--muted); max-width: 52ch; margin: 0 0 30px; font-size: 18px; }
+.actions { display: flex; gap: 12px; flex-wrap: wrap; }
+@media (max-width: 880px) { .hero { grid-template-columns: 1fr; padding-top: 44px; padding-bottom: 56px; } }
